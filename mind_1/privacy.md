@@ -1,29 +1,29 @@
 # Privacy Policy for Mind Ember Games
 
-_Last updated: 2026-11-11. Developer: Active Mind Craft. Contact: ggprouser@gmail.com_
+_Last updated: 2026-12-26. Developer: Active Mind Craft. Contact: ggprouser@gmail.com. Package: com.activemindcraft.mindember_
 
-Mind Ember Games (package `com.activemindcraft.mindember`) is a single-player puzzle and block game hub for adults. It has no account system and no server of its own.
+Mind Ember Games is a single-player collection of puzzle and block games. It has no account system and no server of its own.
 
-## Data stored on your device
-Game progress, best scores, coins, streaks, challenges, achievements, settings and purchase status are stored locally on your device. We cannot see this data. Uninstalling the app or clearing its storage removes it.
+**What the app stores on your device:** your scores, coins, daily reward and streak progress, challenge and achievement progress, game history, settings and purchase status (for example whether ads were removed). This data stays on your device and is deleted when you uninstall the app. It is not sent to us.
 
-## Advertising (Google AdMob)
-The app shows banner ads (only before and after a game, never during play) and optional rewarded ads through Google AdMob. AdMob may collect approximate location (from your IP address), ad interaction data, diagnostics and device identifiers to serve, measure and secure ads. See https://policies.google.com/technologies/ads and https://policies.google.com/privacy. Where required (for example the EEA and UK) we ask for your consent before ads are requested; you can review your choice in Settings.
+**Advertising:** The app shows banner ads (before and after a game, never during play) and optional rewarded ads that you choose to watch, through Google AdMob (Google Mobile Ads SDK). AdMob may collect and use your device's advertising ID, IP address (approximate location), device and app information, ad interaction data and diagnostics to serve, personalise, measure and protect ads, and may share this with its partners. Ads are limited to content rated PG or lower. See https://policies.google.com/technologies/ads and https://policies.google.com/privacy. Before ads are requested, players are asked for their consent with Google's consent form. If you do not consent, you may see less relevant ads or no ads; the games still work. You can change your choice at any time from "Ad privacy options" in Settings. You can also reset or delete your advertising ID, or opt out of ad personalisation, in Android Settings > Privacy > Ads.
 
-## Purchases
-Optional purchases (coin packs, Remove Ads) are processed by Google Play. We do not receive your payment details.
+**Purchases:** Purchases (remove ads, coin packs) are processed by Google Play Billing. We do not receive your payment details.
 
-## Notifications
-If you opt in, the app schedules a local daily-reward reminder on your device. No push service is used. You can turn it off in Settings or in Android settings.
+**Notifications:** If you turn on the daily reward reminder, the app schedules a local notification on your device. No data is sent anywhere for this. You can turn it off in Settings or in Android notification settings.
 
-## Analytics, accounts and servers
-No analytics, crash-reporting or backend service. The app does not use Firebase and does not ask for your name or email. Only Google AdMob and Google Play communicate over the network.
+**Sharing:** If you tap a Share button, Android opens its share sheet with a short text and sometimes a picture of your score or achievement. You choose the app that receives it. The app itself sends nothing.
 
-## Google Play Games
-Sign-in with Google Play Games is optional and off by default. If you sign in, your player ID and your best score in each game (and, if the app offers it, the achievements you earn) are sent to Google Play Games for that game's leaderboard, and your progress may be saved in your Google Play Games saved data. Zen runs never send a score. If you do not sign in, scores stay on your device. The app works fully without it.
+**Google Play Games:** This version does not sign you in to Google Play Games and does not collect a player ID. If a later version adds sign-in, this policy will be updated first.
 
-## Children
-The app is for adults and is not directed to children under 13.
+**Analytics and servers:** The app contains no analytics or crash-reporting SDK and does not use Firebase. We do not operate a backend and do not collect, sell or share personal data ourselves.
 
-## Your choices
-Reset your advertising ID in Android settings; use the privacy options in Settings; uninstall the app to remove local data.
+**Adults only:** The app is made for adults (18 and over). It is not directed to children and we do not knowingly collect their data.
+
+**Changes:** We may update this policy; the date above shows the latest version.
+
+## Web version
+
+A web version of the game runs in your browser. It has no account and no sign-in. Your progress is kept in your browser's local storage on your device only; clearing your browser data removes it, and it is not sent to us.
+
+**Ads (web version only):** the web version can show Google AdSense ads on the menu, before a game and after a game, never during play. They are switched off until we turn them on. When on, Google and its partners may use cookies or similar technology to show ads and to measure them. This app is for adults. Ads on the web version may be personalised where you agree to that in the ad privacy choices shown by Google's consent tool (Tag for Age Treatment: not set). Where a consent message is required, Google's certified consent tool shows it, and "Ad privacy choices" in Settings reopens it. The Android app is not affected by this section.
