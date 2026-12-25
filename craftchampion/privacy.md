@@ -8,11 +8,11 @@ Craft Champion Games is a revision game for students in Years 11 and 12. It has 
 
 **Learning content:** the app fetches learning content (question packs) from one fixed web address, using plain downloads. The app sends nothing about the student or the device to that address; like any web request it can be seen by the host as an ordinary connection from your network.
 
-**Advertising:** the app's ads are set to child-directed treatment with a low content rating (PG at most). It shows one small banner, only before and after a game, never during play. There are no pop-up ads and no ads that give rewards. Ads are served by a child-safe ad network through the Google Mobile Ads SDK, which may use device and app information to serve and measure ads; with this treatment it does not show personalised ads. A one-time purchase removes ads. See https://policies.google.com/technologies/ads.
+**Advertising:** the Android app shows no ads and contains no advertising software. It does not use an advertising ID.
 
 **Google Play Games:** this version does not sign you in to Google Play Games and does not collect a player ID. If a later version adds sign-in, this policy will be updated first.
 
-**Purchases:** purchases (coin packs, Remove Ads, the Full Unlock and extra content packs) sit behind a "grown-up" question. They are processed by Google Play Billing. We do not receive payment details.
+**Purchases:** the Android app currently sells nothing. If we add a one-time purchase it will be for a parent, behind a "grown-up" question, and processed by Google Play Billing.
 
 **Notifications:** an optional reminder is a local notification on the device. No data is sent for it.
 
@@ -22,7 +22,7 @@ Craft Champion Games is a revision game for students in Years 11 and 12. It has 
 
 **Young users:** we do not knowingly collect personal information from children. If you think we have, contact us and we will help you remove it.
 
-**Your choices:** a one-time purchase removes ads; clear the app's storage or uninstall it to remove all local data.
+**Your choices:** clear the app's storage or uninstall it to remove all local data.
 
 **Changes:** we may update this policy; the date above shows the latest version.
 
